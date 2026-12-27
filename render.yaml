@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: financial-intelligence-rag
+    runtime: docker
+    plan: free
+    healthCheckPath: /_stcore/health
+    autoDeploy: true
